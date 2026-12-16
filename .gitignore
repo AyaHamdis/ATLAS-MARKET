@@ -1,0 +1,28 @@
+
+# Compiled programs
+*.exe
+*.dll
+*.o
+*.obj
+
+# Binary database files and private data
+*.dat
+
+# Test folders
+dashboard_test/
+data_test/
+test_customer/
+test_employee/
+
+# Test and backup source files
+src/*_before_*.c
+
+# Generated receipts
+data/receipts/
+
+# Temporary files
+*.tmp
+*.bak
+
+# IDE files
+.vscode/
